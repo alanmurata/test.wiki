@@ -1,12 +1,12 @@
 <entry>
-	<name="New Mobile"\>
-	<version=1.0\>
-	<releaseDate=19/03/2015\>
-	<downloadLink="www.uol.com.br"\>
+	<name="New Mobile"/>
+	<version=1.0/>
+	<releaseDate=19/03/2015/>
+	<downloadLink="http://10.101.102.26:8081/SVUpdate/download"/>
 </entry>
 <entry>
-	<name="SS Ronda"\>
-	<version=1.0\>
-	<releaseDate=19/03/2015\>
-	<downloadLink="www.terra.com.br"\>
+	<name="SS Ronda"/>
+	<version=1.0/>
+	<releaseDate=19/03/2015/>
+	<downloadLink="www.terra.com.br"/>
 </entry>
